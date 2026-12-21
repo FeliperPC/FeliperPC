@@ -2,8 +2,7 @@
 
 Full-Stack Engineer with 4+ years of experience building scalable web applications with **Angular, React, Next.js, Node.js and NestJS**.
 
-Currently working at **Rubeus** (leading EdTech CRM in Latin America) and running my own consulting practice **LIZ - Solutions**.  
-Also a professor at **Unifagoc**, teaching Web & Mobile development.
+Currently running my own consulting practice **LIZ - Solutions**. 
 
 
 ## 🧰 Main Languages and Tools
